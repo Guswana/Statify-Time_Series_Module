@@ -1,66 +1,22 @@
 # Statify
 
-Aplikasi Analisis Statistik Open Source dengan frontend Next.js dan backend Express.
+Aplikasi analisis statistik berbasis web yang dikembangkan menggunakan next.js dan wasm. Aplikasi dapat diakses melalui tautan berikut https://statify-dev.student.stis.ac.id/
 
-## Struktur Proyek
+## Statify Modul Analisis Time Series
 
-Proyek ini menggunakan struktur monorepo dengan npm workspaces:
+Statify pada modul ini menyediakan lima menu analisis time series, yaitu
+    1. Smoothing
+    2. Decomposition
+    3. Autocorrelation
+    4. Unit Root Test
+    5. Box-Jenkins Model
 
+## Dokumentasi Penggunaan
+
+Pengguna dapat membaca dokumentasi rumus dan penggunaan Statify Modul Analisis Time Series tautan berikut
 ```
-statify/
-├── frontend/        # Next.js application
-├── backend/         # Express API
-├── package.json     # Root package.json untuk workspaces
-└── docker-compose.yml
+- Dokumentasi Rumus
+    https://drive.google.com/file/d/1KGKAv_QS7ln2mFK5v3800vyzi9ypKzft/view?usp=drive_link
+- Dokumentasi Penggunaan
+    https://drive.google.com/file/d/1RkrwpeQQqO3YDJdSKxtcos2fdMax49ML/view?usp=drive_link
 ```
-
-## Pengembangan
-
-### Prasyarat
-
-- Node.js 18+ 
-- npm 7+
-
-### Setup Awal
-
-1. Clone repository:
-   ```bash
-   git clone https://github.com/yourusername/statify.git
-   cd statify
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm run install:all
-   ```
-
-3. Buat file `.env` berdasarkan `.env.example` (jika ada):
-   ```bash
-   cp .env.example .env
-   ```
-
-4. Jalankan aplikasi dalam mode development:
-   ```bash
-   npm run dev
-   ```
-
-Ini akan menjalankan frontend di http://localhost:3000 dan backend di http://localhost:5000.
-
-## Menggunakan Docker
-
-1. Build dan jalankan container:
-   ```bash
-   docker compose up -d
-   ```
-
-2. Akses aplikasi di:
-   - Frontend: http://localhost:3001
-   - Backend: http://localhost:5000
-
-## Deployment
-
-Aplikasi dikonfigurasi untuk deployment sebagai container Docker. Lihat `frontend/Dockerfile.frontend` dan `backend/Dockerfile.backend` untuk detail konfigurasi.
-
-## Lisensi
-
-[License informasi]

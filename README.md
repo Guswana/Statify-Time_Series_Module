@@ -14,9 +14,7 @@ Statify pada modul ini menyediakan lima menu analisis time series, yaitu
 ## Dokumentasi Penggunaan
 
 Pengguna dapat membaca dokumentasi rumus dan penggunaan Statify Modul Analisis Time Series tautan berikut
-```
-- Dokumentasi Rumus
+    - Dokumentasi Rumus
     https://drive.google.com/file/d/1KGKAv_QS7ln2mFK5v3800vyzi9ypKzft/view?usp=drive_link
-- Dokumentasi Penggunaan
+    - Dokumentasi Penggunaan
     https://drive.google.com/file/d/1RkrwpeQQqO3YDJdSKxtcos2fdMax49ML/view?usp=drive_link
-```

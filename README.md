@@ -8,12 +8,12 @@
 **Deskripsi Singkat**
 ---
 
-# Statify
+## 1. Statify
 Aplikasi analisis statistik berbasis web yang dikembangkan menggunakan **Next.js** dan **WebAssembly (Rust)**.  
 Aplikasi dapat diakses melalui tautan berikut:  
 👉 [https://statify-dev.student.stis.ac.id/](https://statify-dev.student.stis.ac.id/)
 
-## Modul Analisis Time Series
+## 2. Modul Analisis Time Series
 Statify pada modul ini menyediakan lima menu analisis time series, yaitu:
 1. **Smoothing**
 2. **Decomposition**
@@ -21,7 +21,7 @@ Statify pada modul ini menyediakan lima menu analisis time series, yaitu:
 4. **Unit Root Test**
 5. **Box-Jenkins Model**
 
-## Dokumentasi
+## 3. Dokumentasi
 Pengguna dapat membaca dokumentasi rumus dan panduan penggunaan Statify Modul Analisis Time Series melalui tautan berikut:
 - [Dokumentasi Rumus](https://drive.google.com/file/d/1KGKAv_QS7ln2mFK5v3800vyzi9ypKzft/view?usp=drive_link)  
 - [Panduan Penggunaan](https://drive.google.com/file/d/1RkrwpeQQqO3YDJdSKxtcos2fdMax49ML/view?usp=drive_link)
@@ -30,7 +30,7 @@ Pengguna dapat membaca dokumentasi rumus dan panduan penggunaan Statify Modul An
 
 **Struktur Direktori**
 ---
-#Struktur Direktori Inti
+# 1. Struktur Direktori Inti
 
 ```
 TimeSeries/
@@ -59,7 +59,7 @@ TimeSeries/
   wasm/                   // Rust + WebAssembly sumber perhitungan
 ```
 
-#Pola Submodul Analisis Time Series
+# 2. Pola Submodul Analisis Time Series
 
 Setiap submodul (contoh: `Autocorrelation/`):
 
@@ -73,7 +73,7 @@ Setiap submodul (contoh: `Autocorrelation/`):
 | `analyze/analyze.ts` | Fungsi pemanggil backend / wasm; normalisasi input & mapping output |
 | `test/*.test.ts` | Unit test perilaku hook/analyze (mock data) |
 
-## 5. Struktur Folder Penghitungan Menggunakan WebAssembly (Rust)
+## 3. Struktur Folder Penghitungan Menggunakan WebAssembly (Rust)
 
 Lokasi: `TimeSeries/wasm/`
 

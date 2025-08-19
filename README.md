@@ -1,14 +1,20 @@
-**Nama**: Guswana Adventus
-**NIM**: 222112082
-**Judul Skripsi**: Pengembangan Statify Aplikasi Analisis Statistik Modul Analisis Time Series
-**Dosen Pembimbing**: Ibnu Santoso, S.S.T.,M.T.
-**Deskripsi**:
+# Skripsi
+
+**Nama**            : Guswana Adventus  
+**NIM**             : 222112082  
+**Judul Skripsi**   : Pengembangan Statify: Aplikasi Analisis Statistik Modul Analisis Time Series  
+**Dosen Pembimbing**: Ibnu Santoso, S.S.T., M.T.  
+
+**Deskripsi Singkat**
+---
+
 # Statify
 Aplikasi analisis statistik berbasis web yang dikembangkan menggunakan **Next.js** dan **WebAssembly (Rust)**.  
-Aplikasi dapat diakses di: [statify-dev.student.stis.ac.id](https://statify-dev.student.stis.ac.id/)
+Aplikasi dapat diakses melalui tautan berikut:  
+👉 [https://statify-dev.student.stis.ac.id/](https://statify-dev.student.stis.ac.id/)
 
 ## Modul Analisis Time Series
-Statify pada modul ini menyediakan lima analisis utama:
+Statify pada modul ini menyediakan lima menu analisis time series, yaitu:
 1. **Smoothing**
 2. **Decomposition**
 3. **Autocorrelation**
@@ -16,11 +22,14 @@ Statify pada modul ini menyediakan lima analisis utama:
 5. **Box-Jenkins Model**
 
 ## Dokumentasi
+Pengguna dapat membaca dokumentasi rumus dan panduan penggunaan Statify Modul Analisis Time Series melalui tautan berikut:
 - [Dokumentasi Rumus](https://drive.google.com/file/d/1KGKAv_QS7ln2mFK5v3800vyzi9ypKzft/view?usp=drive_link)  
 - [Panduan Penggunaan](https://drive.google.com/file/d/1RkrwpeQQqO3YDJdSKxtcos2fdMax49ML/view?usp=drive_link)
 
+---
 
-**Struktur Direktori**:
+**Struktur Direktori**
+---
 #Struktur Direktori Inti
 
 ```
@@ -83,3 +92,4 @@ src/
     smoothing/
     unit_root_test/
 ```
+---
